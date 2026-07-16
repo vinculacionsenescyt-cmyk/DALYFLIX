@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿En qué década comenzaron las investigaciones sobre el Procesamiento del Lenguaje Natural?",
+    "opciones": [
+      "1930",
+      "1950",
+      "1980",
+      "2000"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Comenzaron en los años 1950 con los primeros experimentos de traducción automática."
+  },
+  {
+    "pregunta": "¿Qué característica tenían los primeros sistemas de PLN?",
+    "opciones": [
+      "Aprendían automáticamente.",
+      "Estaban basados en reglas lingüísticas.",
+      "Utilizaban redes neuronales profundas.",
+      "Funcionaban mediante modelos Transformer."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Se basaban en reglas programadas manualmente por expertos."
+  },
+  {
+    "pregunta": "¿Qué arquitectura revolucionó el PLN moderno?",
+    "opciones": [
+      "CNN",
+      "RNN",
+      "Transformer",
+      "GAN"
+    ],
+    "respuesta_correcta": 2,
+    "explicacion": "La arquitectura Transformer introducida por Google en 2017 revolucionó el campo."
+  },
+  {
+    "pregunta": "¿Quién publicó el artículo Attention Is All You Need?",
+    "opciones": [
+      "IBM",
+      "Microsoft",
+      "Google Research",
+      "OpenAI"
+    ],
+    "respuesta_correcta": 2,
+    "explicacion": "Fue publicado por investigadores de Google en 2017."
+  },
+  {
+    "pregunta": "¿Cuál de estas herramientas utiliza modelos de lenguaje de gran escala?",
+    "opciones": [
+      "ChatGPT",
+      "Paint",
+      "Excel",
+      "VLC Media Player"
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "ChatGPT utiliza Modelos de Lenguaje de Gran Escala (LLM)."
+  }
+]

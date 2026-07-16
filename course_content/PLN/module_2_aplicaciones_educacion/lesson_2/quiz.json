@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Cuál es el propósito principal de la evaluación formativa?",
+    "opciones": [
+      "Asignar únicamente una calificación.",
+      "Acompañar y mejorar el aprendizaje del estudiante.",
+      "Sustituir la enseñanza.",
+      "Eliminar las evaluaciones finales."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Busca acompañar al estudiante para mejorar su proceso de aprendizaje."
+  },
+  {
+    "pregunta": "¿Qué puede analizar una herramienta basada en PLN?",
+    "opciones": [
+      "Respuestas abiertas de los estudiantes.",
+      "Componentes electrónicos.",
+      "Redes de internet.",
+      "Equipos informáticos."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El PLN puede analizar ensayos y textos para generar feedback."
+  },
+  {
+    "pregunta": "¿Por qué el docente debe revisar la retroalimentación generada por IA?",
+    "opciones": [
+      "Porque la IA puede presentar errores o sesgos.",
+      "Porque la IA nunca responde.",
+      "Porque las respuestas siempre son incorrectas.",
+      "Porque no puede procesar texto."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El criterio del docente asegura que la retroalimentación sea correcta y pertinente."
+  },
+  {
+    "pregunta": "¿Cuál es un beneficio del PLN en evaluación?",
+    "opciones": [
+      "Retroalimentación inmediata y personalizada.",
+      "Eliminar al docente.",
+      "Evitar que los estudiantes escriban.",
+      "Reemplazar el currículo."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "Permite que los alumnos reciban sugerencias de manera rápida y adaptada."
+  },
+  {
+    "pregunta": "¿Qué principio debe respetarse al utilizar IA en evaluación?",
+    "opciones": [
+      "Integridad académica y protección de datos.",
+      "Eliminar la privacidad.",
+      "Compartir toda la información.",
+      "Automatizar todas las decisiones."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El uso responsable requiere transparencia y cuidado de los datos."
+  }
+]

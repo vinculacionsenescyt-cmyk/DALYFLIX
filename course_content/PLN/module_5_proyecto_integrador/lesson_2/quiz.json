@@ -1,0 +1,55 @@
+{
+  "title": "Evaluación Formativa",
+  "questions": [
+    {
+      "q": "¿Cuál fue la arquitectura responsable del salto cualitativo de la IA en 2017?",
+      "opts": [
+        "Red Neuronal Convolucional (CNN)",
+        "Transformer",
+        "Máquina de Turing",
+        "Sistema Experto Basado en Reglas"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Qué es el PLN?",
+      "opts": [
+        "Un plan de negocios",
+        "Intersección de la IA con el procesamiento y comprensión del lenguaje humano",
+        "Un procesador de números lógicos",
+        "Proceso Lineal Negativo"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Cuál es la función del Human-in-the-loop?",
+      "opts": [
+        "Acelerar el cálculo",
+        "Evitar automatización de decisiones críticas y mitigar riesgos éticos",
+        "Entrenar el modelo en secreto",
+        "Destruir la máquina"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "El uso de IA para crear retroalimentación o rúbricas se basa en la técnica de:",
+      "opts": [
+        "Prompt Engineering (Ingeniería de Instrucciones)",
+        "Web Scraping",
+        "Criptografía asimétrica",
+        "Overclocking"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "La tutoría adaptativa usa PLN para:",
+      "opts": [
+        "Calificar automáticamente con 100 a todos",
+        "Ajustar la dificultad y el contenido al estado cognitivo del alumno en tiempo real",
+        "Bloquear el internet",
+        "Traducir páginas web estáticamente"
+      ],
+      "ans": 1
+    }
+  ]
+}

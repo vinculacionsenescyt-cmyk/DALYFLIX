@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DALYFLIX - Video Player</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface": "#131313",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-primary": "#004ced",
+                        "on-surface-variant": "#c3c5d9",
+                        "on-secondary-fixed": "#221b00",
+                        "surface-container-highest": "#353534",
+                        "secondary-container": "#ffdb3c",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-fixed": "#dde1ff",
+                        "on-tertiary-container": "#e7e5e4",
+                        "error-container": "#93000a",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed": "#001452",
+                        "on-secondary-fixed-variant": "#544600",
+                        "secondary-fixed": "#ffe16d",
+                        "on-background": "#e5e2e1",
+                        "outline": "#8d90a2",
+                        "on-primary-container": "#dfe3ff",
+                        "primary-container": "#0052ff",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "surface-tint": "#b7c4ff",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "error": "#ffb4ab",
+                        "tertiary": "#c8c6c5",
+                        "tertiary-container": "#676666",
+                        "outline-variant": "#434656",
+                        "on-tertiary": "#303030",
+                        "on-tertiary-fixed": "#1b1b1c",
+                        "on-surface": "#e5e2e1",
+                        "primary": "#b7c4ff",
+                        "surface-dim": "#131313",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-bright": "#393939",
+                        "secondary": "#fff9ef",
+                        "surface-variant": "#353534",
+                        "on-secondary-container": "#725f00",
+                        "on-secondary": "#3a3000",
+                        "inverse-on-surface": "#313030",
+                        "background": "#131313",
+                        "on-error": "#690005",
+                        "on-primary": "#002682",
+                        "secondary-fixed-dim": "#e9c400"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "unit": "4px",
+                        "margin-desktop": "60px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Bebas Neue"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg": ["Bebas Neue"],
+                        "headline-lg": ["Bebas Neue"],
+                        "headline-md": ["Bebas Neue"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "32px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["72px", { "lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "32px", "letterSpacing": "0.03em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .player-controls-gradient {
+            background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0) 100%);
+        }
+        .top-gradient {
+            background: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+        }
+        /* Custom range slider styling for webkit */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #b7c4ff;
+            cursor: pointer;
+            margin-top: -6px; /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
+            box-shadow: 0 0 10px rgba(183, 196, 255, 0.5);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface h-screen w-screen overflow-hidden font-body-md text-body-md select-none group">
+<!-- Video Container (Simulated with an image for design purposes) -->
+<div class="relative w-full h-full bg-surface-container-lowest">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="A cinematic, high-contrast still frame from an intense drama series. A lone figure stands in a dimly lit, modern architectural space with vast windows. The lighting is moody, with deep shadows and striking electric blue rim light highlighting the subject's profile. The overall aesthetic is premium, high-budget streaming content, evoking focus and prestige within a dark UI context." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXk4wRsEvbg81CVGB22fAzb773mfLjwG97Ru2bNF6XtgMUYMgwlFKIVISexJS2uRFs8NQMBbFymnbaFvYWVRbYk6MeJPEiWyHUSrlnxYJuXwsZv5vxQAQ3CCheuOkj1nSFTV-Fbfyl_let-JYaJ1jfJ1rnq2G__O_0lBUES6rZLTIYdnaGE2u6RzJEC4Q_aBmUa16hpORFScfJfEhrXa7jd9zQzuSFUZAtvlA5ehUgX-PXwVkRrB1wrAwR90r330hBY62ZCNYtWds9')"></div>
+<!-- Optional overlay for darker video feel -->
+<div class="absolute inset-0 bg-black/20"></div>
+<!-- Top Controls (Volver & Info) -->
+<div class="absolute top-0 left-0 w-full p-margin-mobile md:p-margin-desktop top-gradient z-10 flex justify-between items-start opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<!-- Volver Button -->
+<button class="flex items-center gap-2 text-on-surface hover:text-secondary-container transition-colors group/back">
+<span class="material-symbols-outlined text-3xl group-hover/back:-translate-x-1 transition-transform">arrow_back</span>
+<span class="font-label-lg text-label-lg uppercase hidden md:inline-block">Volver</span>
+</button>
+<!-- Video Title/Context -->
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Curso: Cinematografía Avanzada</p>
+<h1 class="font-headline-md text-headline-md text-on-surface">Episodio 4: Dominando la Luz</h1>
+</div>
+</div>
+<!-- Bottom Controls -->
+<div class="absolute bottom-0 left-0 w-full px-margin-mobile md:px-margin-desktop pb-8 pt-24 player-controls-gradient z-10 flex flex-col gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<!-- Progress Bar Area -->
+<div class="w-full flex items-center gap-4 group/progress cursor-pointer">
+<span class="font-label-sm text-label-sm text-on-surface w-12 text-right">12:34</span>
+<div class="relative flex-grow h-1.5 bg-white/20 rounded-full overflow-hidden group-hover/progress:h-2 transition-all">
+<!-- Buffered -->
+<div class="absolute top-0 left-0 h-full bg-white/30 w-3/4"></div>
+<!-- Played (Electric Blue / Primary) -->
+<div class="absolute top-0 left-0 h-full bg-primary-container w-1/2 relative">
+<!-- Playhead thumb indicator (visual only for non-input element) -->
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-primary rounded-full shadow-[0_0_10px_rgba(0,82,255,0.8)] opacity-0 group-hover/progress:opacity-100 transition-opacity"></div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant w-12">45:00</span>
+</div>
+<!-- Main Control Row -->
+<div class="flex justify-between items-center mt-2">
+<!-- Left: Playback & Volume -->
+<div class="flex items-center gap-6">
+<button class="text-on-surface hover:text-primary transition-colors hover:scale-110 transform duration-200">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">pause_circle</span>
+</button>
+<button class="text-on-surface hover:text-primary transition-colors hidden sm:block">
+<span class="material-symbols-outlined text-2xl">replay_10</span>
+</button>
+<button class="text-on-surface hover:text-primary transition-colors hidden sm:block">
+<span class="material-symbols-outlined text-2xl">forward_10</span>
+</button>
+<!-- Volume Control (Hover to expand) -->
+<div class="flex items-center gap-2 group/volume relative ml-4">
+<button class="text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+</button>
+<div class="w-0 overflow-hidden group-hover/volume:w-24 transition-all duration-300 flex items-center">
+<input class="w-full appearance-none bg-transparent" max="100" min="0" type="range" value="80"/>
+</div>
+</div>
+</div>
+<!-- Center: Title (Visible on larger screens if desired, but kept minimal here) -->
+<div class="hidden lg:block text-center opacity-50 font-label-sm text-label-sm tracking-widest uppercase">
+                    DALYFLIX PLAYER
+                </div>
+<!-- Right: Settings & Fullscreen -->
+<div class="flex items-center gap-4 md:gap-6">
+<button class="text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">closed_caption</span>
+</button>
+<button class="text-on-surface hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</button>
+<button class="text-on-surface hover:text-secondary-container transition-colors ml-2">
+<span class="material-symbols-outlined text-2xl">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Big Play Button Overlay (For paused state - purely visual in this static mockup) -->
+<!-- <div class="absolute inset-0 flex items-center justify-center bg-black/40 z-0 opacity-0 transition-opacity">
+            <button class="w-24 h-24 rounded-full bg-primary-container/20 backdrop-blur-md flex items-center justify-center hover:bg-primary-container/40 transition-all hover:scale-105 border border-primary/30">
+                <span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            </button>
+        </div> -->
+</div>
+</body></html>

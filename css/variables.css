@@ -1,0 +1,132 @@
+/* ============================================
+   DALYFLIX Design Tokens
+   Inspired by Netflix dark cinematic aesthetic
+   ============================================ */
+
+:root {
+  /* ── Background Colors ── */
+  --bg-primary: #141414;
+  --bg-secondary: #141414;
+  --bg-tertiary: #181818;
+  --bg-card: #181818;
+  --bg-card-hover: #221F1F;
+  --bg-surface: #181818;
+  --bg-input: #181818;
+  --bg-overlay: rgba(20, 20, 20, 0.85);
+  --bg-modal: #221F1F;
+  --bg-glass: rgba(20, 20, 20, 0.85);
+  --bg-navbar: rgba(20, 20, 20, 0.95);
+
+  /* ── Brand Colors ── */
+  --accent-red: #E50914;
+  --accent-red-hover: #B20710;
+  --accent-red-dark: #B20710;
+  --accent-red-glow: rgba(229, 9, 20, 0.3);
+  --accent-red-subtle: rgba(229, 9, 20, 0.15);
+
+  /* ── Text Colors ── */
+  --text-primary: #FFFFFF;
+  --text-secondary: #B3B3B3;
+  --text-muted: #808080;
+  --text-dim: #5a5a5a;
+  --text-link: #E50914;
+  --text-link-hover: #B20710;
+
+  /* ── Status Colors ── */
+  --success: #46d369;
+  --success-bg: rgba(70, 211, 105, 0.12);
+  --warning: #f5c518;
+  --warning-bg: rgba(245, 197, 24, 0.12);
+  --error: #e87c03;
+  --error-bg: rgba(232, 124, 3, 0.12);
+  --info: #0080ff;
+  --info-bg: rgba(0, 128, 255, 0.12);
+
+  /* ── Border Colors ── */
+  --border-color: #808080;
+  --border-light: #B3B3B3;
+  --border-subtle: rgba(128, 128, 128, 0.3);
+  --border-focus: #E50914;
+
+  /* ── Typography ── */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Bebas Neue', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --fs-xs: 0.7rem;
+  --fs-sm: 0.8rem;
+  --fs-base: 0.95rem;
+  --fs-md: 1.05rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+  --fs-4xl: 3.2rem;
+  --fs-hero: 4rem;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-black: 900;
+
+  --lh-tight: 1.2;
+  --lh-base: 1.5;
+  --lh-relaxed: 1.7;
+
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.05em;
+  --ls-logo: 0.12em;
+
+  /* ── Spacing ── */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* ── Border Radius ── */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 50%;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 16px 50px rgba(0, 0, 0, 0.7);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 15px var(--accent-red-glow);
+  --shadow-glow: 0 0 20px var(--accent-red-glow);
+  --shadow-input-focus: 0 0 0 2px var(--accent-red-glow);
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index Scale ── */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+  --z-tooltip: 700;
+
+  /* ── Sizes ── */
+  --navbar-height: 64px;
+  --sidebar-width: 280px;
+  --card-width: 240px;
+  --card-height: 135px;
+  --max-width: 1400px;
+  --content-width: 1200px;
+}

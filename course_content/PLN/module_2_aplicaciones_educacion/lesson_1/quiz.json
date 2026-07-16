@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Qué significa personalizar el aprendizaje?",
+    "opciones": [
+      "Enseñar exactamente lo mismo a todos.",
+      "Adaptar contenidos y actividades a las necesidades de cada estudiante.",
+      "Utilizar únicamente plataformas virtuales.",
+      "Sustituir completamente al docente."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Consiste en adaptar el proceso al ritmo y necesidades individuales."
+  },
+  {
+    "pregunta": "¿Qué herramienta puede actuar como tutor inteligente?",
+    "opciones": [
+      "Excel",
+      "ChatGPT",
+      "Paint",
+      "VLC"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "ChatGPT puede funcionar como tutor virtual interactivo."
+  },
+  {
+    "pregunta": "¿Cuál es uno de los beneficios del PLN en educación?",
+    "opciones": [
+      "Eliminar las evaluaciones.",
+      "Proporcionar retroalimentación personalizada.",
+      "Reemplazar los libros.",
+      "Sustituir completamente al profesor."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Permite dar retroalimentación inmediata y específica al estudiante."
+  },
+  {
+    "pregunta": "¿Qué debe hacer siempre el docente al utilizar Inteligencia Artificial?",
+    "opciones": [
+      "Aceptar todas las respuestas automáticamente.",
+      "Verificar la calidad de la información generada.",
+      "Evitar cualquier interacción con los estudiantes.",
+      "Desactivar la evaluación."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Es fundamental verificar éticamente la información."
+  },
+  {
+    "pregunta": "¿Cuál es el propósito principal de un tutor inteligente?",
+    "opciones": [
+      "Personalizar el aprendizaje y apoyar al estudiante.",
+      "Calificar automáticamente sin supervisión.",
+      "Reemplazar al docente.",
+      "Eliminar las clases presenciales."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El objetivo es apoyar y personalizar el proceso de aprendizaje."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Qué significa PLN?",
+    "opciones": [
+      "Programación Lógica Numérica",
+      "Procesamiento del Lenguaje Natural",
+      "Plataforma de Lenguaje Neuronal",
+      "Procesamiento Lineal Numérico"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "PLN es la sigla de Procesamiento del Lenguaje Natural."
+  },
+  {
+    "pregunta": "¿Cuál de las siguientes herramientas utiliza PLN?",
+    "opciones": [
+      "ChatGPT",
+      "Excel",
+      "Paint",
+      "Calculadora"
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "ChatGPT es un modelo de lenguaje basado en PLN."
+  },
+  {
+    "pregunta": "¿Cuál es una aplicación educativa del PLN?",
+    "opciones": [
+      "Personalizar el aprendizaje",
+      "Formatear discos",
+      "Diseñar hardware",
+      "Reparar computadoras"
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El PLN puede adaptar contenido a las necesidades del estudiante."
+  },
+  {
+    "pregunta": "¿Qué tecnología utilizan ChatGPT y Gemini?",
+    "opciones": [
+      "Bases de datos",
+      "Modelos de Lenguaje de Gran Tamaño (LLM)",
+      "Sistemas Operativos",
+      "Redes LAN"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Se basan en LLMs entrenados con grandes cantidades de texto."
+  },
+  {
+    "pregunta": "¿Por qué es importante el uso ético del PLN?",
+    "opciones": [
+      "Reemplaza al docente.",
+      "Garantiza respuestas 100% correctas.",
+      "Ayuda a usar IA responsablemente.",
+      "Elimina evaluaciones."
+    ],
+    "respuesta_correcta": 2,
+    "explicacion": "Siempre hay que verificar la información y usarla con criterio."
+  }
+]

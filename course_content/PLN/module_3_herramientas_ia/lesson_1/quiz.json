@@ -1,0 +1,55 @@
+{
+  "title": "Evaluación Formativa",
+  "questions": [
+    {
+      "q": "¿Quién desarrolló el modelo Claude?",
+      "opts": [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "Meta"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "¿Qué métrica determina cuánto texto puede leer o generar un modelo de una sola vez?",
+      "opts": [
+        "Velocidad de reloj",
+        "Ventana de Contexto (Tokens)",
+        "Megapíxeles",
+        "Ancho de banda"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Qué LLM es conocido por su integración nativa con Google Workspace?",
+      "opts": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Llama"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "La \"Constitutional AI\" es un enfoque primario de:",
+      "opts": [
+        "Anthropic (Claude)",
+        "OpenAI (GPT)",
+        "Google (Gemini)",
+        "Apple"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Por qué un docente elegiría un modelo con ventana de contexto muy amplia?",
+      "opts": [
+        "Para generar imágenes",
+        "Para analizar libros enteros o documentos largos sin que la IA olvide el principio",
+        "Para traducir palabras sueltas",
+        "Para reducir el costo"
+      ],
+      "ans": 1
+    }
+  ]
+}

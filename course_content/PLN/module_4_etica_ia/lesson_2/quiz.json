@@ -1,0 +1,55 @@
+{
+  "title": "Evaluación Formativa",
+  "questions": [
+    {
+      "q": "El principio de Human-in-the-loop significa:",
+      "opts": [
+        "Que las máquinas reemplazarán a los humanos",
+        "Que siempre debe haber un humano validando, guiando y supervisando el trabajo de la IA",
+        "Que los humanos están atrapados en un bucle temporal",
+        "Que no se debe usar IA"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Cuál es una buena práctica de privacidad al usar herramientas comerciales de PLN?",
+      "opts": [
+        "Poner los nombres completos",
+        "Subir los números de identificación",
+        "Anonimizar los datos antes de enviarlos en el prompt",
+        "Compartir contraseñas"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "En lugar de la prohibición absoluta de la IA en la escuela, los expertos sugieren:",
+      "opts": [
+        "Quitar internet a la escuela",
+        "Enseñar alfabetización en IA y pensamiento crítico para verificar resultados",
+        "Volver al papel y lápiz permanente",
+        "Rendirse"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Qué organización emitió una guía sobre Inteligencia Artificial y Educación recomendando el centramiento en el humano?",
+      "opts": [
+        "UNESCO",
+        "OTAN",
+        "FIFA",
+        "OPEP"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Por qué se debe declarar cuándo se usa IA en materiales educativos?",
+      "opts": [
+        "Por razones estéticas",
+        "Para consumir menos datos",
+        "Por principios éticos de transparencia e integridad académica",
+        "Para promocionar la IA"
+      ],
+      "ans": 2
+    }
+  ]
+}

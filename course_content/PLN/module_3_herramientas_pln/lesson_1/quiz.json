@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Qué empresa desarrolló ChatGPT?",
+    "opciones": [
+      "Google",
+      "OpenAI",
+      "Microsoft",
+      "Anthropic"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "ChatGPT fue creado por OpenAI."
+  },
+  {
+    "pregunta": "¿Qué herramienta se integra mejor con Google Workspace?",
+    "opciones": [
+      "Claude",
+      "Gemini",
+      "ChatGPT",
+      "Copilot"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Gemini pertenece a Google y se integra nativamente en Workspace."
+  },
+  {
+    "pregunta": "¿Qué característica distingue a Claude?",
+    "opciones": [
+      "Integración con Excel.",
+      "Análisis de documentos extensos y enfoque en seguridad.",
+      "Creación de videojuegos.",
+      "Traducción automática únicamente."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Claude destaca por su amplio contexto y fuerte alineación en seguridad."
+  },
+  {
+    "pregunta": "¿Qué tienen en común ChatGPT, Gemini y Claude?",
+    "opciones": [
+      "Son navegadores web.",
+      "Son modelos de lenguaje basados en Inteligencia Artificial.",
+      "Son sistemas operativos.",
+      "Son redes sociales."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Los tres son LLMs (Modelos de Lenguaje de Gran Tamaño)."
+  },
+  {
+    "pregunta": "¿Cuál es una buena práctica al utilizar estas herramientas?",
+    "opciones": [
+      "Aceptar todas las respuestas sin revisión.",
+      "Verificar la información antes de utilizarla.",
+      "Evitar citar fuentes.",
+      "Compartir datos personales."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Es fundamental siempre revisar y contrastar la información generada."
+  }
+]

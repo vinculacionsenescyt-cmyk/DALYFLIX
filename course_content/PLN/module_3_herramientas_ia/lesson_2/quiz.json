@@ -1,0 +1,55 @@
+{
+  "title": "Evaluación Formativa",
+  "questions": [
+    {
+      "q": "¿Qué es el Few-Shot Prompting?",
+      "opts": [
+        "Disparar comandos rápidamente",
+        "Proveer ejemplos dentro del prompt para guiar al modelo",
+        "Usar menos palabras",
+        "Reiniciar el chat"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "Al pedir un recurso a un LLM, ¿cuál es el primer elemento crítico del prompt?",
+      "opts": [
+        "La fecha",
+        "El saludo",
+        "El Rol que debe asumir la IA",
+        "El nombre del docente"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "¿Qué ventaja principal ofrece la generación de recursos mediante IA?",
+      "opts": [
+        "Reemplazar al docente",
+        "Eficiencia en tiempo de diseño instruccional y personalización masiva",
+        "Evitar revisar el material",
+        "Consumir más internet"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Por qué es importante definir el Público Objetivo en el prompt?",
+      "opts": [
+        "Para que la empresa de IA sepa",
+        "Para ajustar el nivel de lectura, vocabulario y tono adecuado del material",
+        "Por motivos legales",
+        "Para cobrar más"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Puede un LLM generar directamente una matriz u hoja de cálculo?",
+      "opts": [
+        "No, solo texto plano",
+        "Sí, pidiendo el formato en CSV o estructura Markdown de tabla",
+        "Solo si se paga",
+        "Solo en imágenes"
+      ],
+      "ans": 1
+    }
+  ]
+}

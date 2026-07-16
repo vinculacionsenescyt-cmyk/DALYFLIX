@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Cuál es el primer paso para diseñar una experiencia educativa?",
+    "opciones": [
+      "Elegir una herramienta de IA.",
+      "Definir los objetivos de aprendizaje.",
+      "Crear una presentación.",
+      "Elaborar la evaluación final."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Todo diseño instruccional efectivo comienza con los objetivos pedagógicos."
+  },
+  {
+    "pregunta": "¿Qué papel cumple la IA en una experiencia educativa?",
+    "opciones": [
+      "Sustituir completamente al docente.",
+      "Apoyar y fortalecer el proceso de enseñanza.",
+      "Calificar automáticamente todas las actividades.",
+      "Diseñar el currículo institucional."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "La tecnología es un apoyo, nunca un sustituto del docente."
+  },
+  {
+    "pregunta": "¿Qué elemento garantiza la calidad pedagógica de una experiencia educativa?",
+    "opciones": [
+      "El diseño instruccional.",
+      "El número de herramientas utilizadas.",
+      "La velocidad de Internet.",
+      "El tipo de computador."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "La estructura pedagógica bien diseñada es fundamental para el éxito."
+  },
+  {
+    "pregunta": "¿Cuál de estos aspectos debe incluir un proyecto educativo?",
+    "opciones": [
+      "Objetivos y evaluación.",
+      "Recursos tecnológicos.",
+      "Consideraciones éticas.",
+      "Todas las anteriores."
+    ],
+    "respuesta_correcta": 3,
+    "explicacion": "Una experiencia integral abarca metas, herramientas y un marco ético."
+  },
+  {
+    "pregunta": "¿Quién es el responsable del proceso educativo?",
+    "opciones": [
+      "La Inteligencia Artificial.",
+      "El docente.",
+      "El navegador.",
+      "El servidor."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "La responsabilidad pedagógica siempre recae en el profesional de la educación."
+  }
+]

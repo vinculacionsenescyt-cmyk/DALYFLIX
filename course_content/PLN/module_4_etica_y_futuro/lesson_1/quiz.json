@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Qué principio protege la información personal de los usuarios?",
+    "opciones": [
+      "Privacidad.",
+      "Productividad.",
+      "Automatización.",
+      "Digitalización."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "La privacidad y protección de datos son fundamentales en el uso de herramientas digitales."
+  },
+  {
+    "pregunta": "¿Qué es un sesgo algorítmico?",
+    "opciones": [
+      "Un error del teclado.",
+      "Una respuesta influenciada por datos desequilibrados o discriminatorios.",
+      "Una actualización del sistema.",
+      "Una mejora del rendimiento."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Ocurre cuando el modelo aprende de datos que contienen prejuicios humanos."
+  },
+  {
+    "pregunta": "¿Por qué es importante la transparencia en la IA?",
+    "opciones": [
+      "Porque permite comprender las limitaciones y funcionamiento del sistema.",
+      "Porque elimina la necesidad de docentes.",
+      "Porque garantiza respuestas perfectas.",
+      "Porque evita utilizar Internet."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "Entender cómo funciona la IA es esencial para usarla críticamente."
+  },
+  {
+    "pregunta": "¿Quién debe supervisar el uso educativo de la IA?",
+    "opciones": [
+      "El docente.",
+      "Únicamente el estudiante.",
+      "El navegador.",
+      "El sistema operativo."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El juicio profesional del docente es irremplazable."
+  },
+  {
+    "pregunta": "¿Cuál es el propósito de una IA responsable?",
+    "opciones": [
+      "Reemplazar completamente a las personas.",
+      "Promover un uso ético, seguro e inclusivo de la tecnología.",
+      "Automatizar todas las decisiones.",
+      "Eliminar la evaluación humana."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "El objetivo es beneficiar a la sociedad minimizando riesgos y daños."
+  }
+]

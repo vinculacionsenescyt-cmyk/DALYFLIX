@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Qué ventaja ofrece la IA Generativa al docente?",
+    "opciones": [
+      "Eliminar la planificación.",
+      "Facilitar la creación de recursos educativos.",
+      "Sustituir completamente la enseñanza.",
+      "Evitar las evaluaciones."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Ayuda a automatizar la producción de materiales y ahorrar tiempo."
+  },
+  {
+    "pregunta": "¿Qué elemento influye más en la calidad del contenido generado?",
+    "opciones": [
+      "La velocidad del computador.",
+      "El prompt utilizado.",
+      "El navegador.",
+      "El sistema operativo."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "Un prompt bien diseñado (Prompt Engineering) produce mejores resultados."
+  },
+  {
+    "pregunta": "¿Qué debe hacer el docente antes de utilizar un recurso generado por IA?",
+    "opciones": [
+      "Publicarlo inmediatamente.",
+      "Revisarlo y adaptarlo al contexto educativo.",
+      "Compartirlo sin verificar.",
+      "Eliminar las referencias."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "El docente debe asegurar que el material es pedagógicamente adecuado y sin errores."
+  },
+  {
+    "pregunta": "¿Cuál de los siguientes recursos puede generar una IA?",
+    "opciones": [
+      "Presentaciones.",
+      "Guías.",
+      "Infografías.",
+      "Todas las anteriores."
+    ],
+    "respuesta_correcta": 3,
+    "explicacion": "La IA puede ayudar a generar todo tipo de recursos educativos."
+  },
+  {
+    "pregunta": "¿Cuál es el rol principal del docente al utilizar IA?",
+    "opciones": [
+      "Ser reemplazado por la tecnología.",
+      "Diseñar, validar y contextualizar los recursos generados.",
+      "Automatizar completamente la evaluación.",
+      "Eliminar la interacción con los estudiantes."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "La IA asiste, pero el docente es quien diseña y valida el uso pedagógico final."
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "title": "Evaluación Formativa",
+  "questions": [
+    {
+      "q": "¿Qué es una alucinación en el contexto de los LLMs?",
+      "opts": [
+        "Un error de interfaz gráfica",
+        "La generación de afirmaciones falsas pero altamente convincentes y gramaticalmente correctas",
+        "Un virus informático",
+        "Un apagón de servidor"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Cuál es el riesgo principal de introducir datos de estudiantes en plataformas públicas de IA?",
+      "opts": [
+        "Que el servidor se caiga",
+        "Que se sature la memoria",
+        "Violación de privacidad y normativas de protección de datos",
+        "Que el estudiante reciba 10"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "¿Por qué los LLMs presentan sesgos?",
+      "opts": [
+        "Porque están programados para ser malos",
+        "Porque aprenden patrones de corpus masivos de texto humano que ya contienen sesgos históricos y culturales",
+        "Por fallos en el procesador",
+        "No tienen sesgos"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "¿Qué legislación europea protege los datos de los usuarios en entornos digitales?",
+      "opts": [
+        "FERPA",
+        "GDPR (Reglamento General de Protección de Datos)",
+        "HIPAA",
+        "COPPA"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "La \"transparencia\" en la IA educativa se refiere principalmente a:",
+      "opts": [
+        "El diseño visual de la app",
+        "La claridad de la pantalla",
+        "Que el estudiante y el docente comprendan cómo la IA tomó una decisión o generó un texto",
+        "Usar pantallas de cristal"
+      ],
+      "ans": 2
+    }
+  ]
+}

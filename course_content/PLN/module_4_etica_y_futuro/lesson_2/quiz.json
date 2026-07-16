@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Cuál es el papel principal del docente al utilizar IA?",
+    "opciones": [
+      "Ser reemplazado por la tecnología.",
+      "Actuar como mediador y supervisor del aprendizaje.",
+      "Delegar completamente la evaluación.",
+      "Automatizar todas las clases."
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "El docente debe mediar el proceso y guiar el uso responsable."
+  },
+  {
+    "pregunta": "¿Qué práctica mejora la calidad de las respuestas generadas por IA?",
+    "opciones": [
+      "Utilizar prompts claros y específicos.",
+      "Escribir instrucciones muy breves.",
+      "No proporcionar contexto.",
+      "Copiar cualquier respuesta."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El Prompt Engineering es fundamental para resultados precisos."
+  },
+  {
+    "pregunta": "¿Por qué es importante verificar la información generada por IA?",
+    "opciones": [
+      "Porque puede contener errores o información desactualizada.",
+      "Porque siempre es incorrecta.",
+      "Porque nunca utiliza fuentes.",
+      "Porque reemplaza al docente."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "Las IA pueden 'alucinar' o presentar datos sesgados."
+  },
+  {
+    "pregunta": "¿Qué debe evitar un docente al utilizar herramientas de IA?",
+    "opciones": [
+      "Compartir datos personales de los estudiantes.",
+      "Diseñar actividades innovadoras.",
+      "Elaborar recursos didácticos.",
+      "Promover el pensamiento crítico."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "Ingresar datos personales viola las normativas de privacidad."
+  },
+  {
+    "pregunta": "¿Cuál es una buena práctica en el uso educativo de la IA?",
+    "opciones": [
+      "Informar cuándo se utilizó Inteligencia Artificial para elaborar un recurso.",
+      "Ocultar el uso de IA.",
+      "Publicar respuestas sin revisión.",
+      "Utilizar únicamente contenido generado automáticamente."
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "La transparencia es uno de los principios éticos más importantes."
+  }
+]

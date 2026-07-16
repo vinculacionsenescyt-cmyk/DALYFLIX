@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DALYFLIX - Course Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface": "#131313",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-primary": "#004ced",
+                        "on-surface-variant": "#c3c5d9",
+                        "on-secondary-fixed": "#221b00",
+                        "surface-container-highest": "#353534",
+                        "secondary-container": "#ffdb3c",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-fixed": "#dde1ff",
+                        "on-tertiary-container": "#e7e5e4",
+                        "error-container": "#93000a",
+                        "surface-container": "#201f1f",
+                        "on-primary-fixed": "#001452",
+                        "on-secondary-fixed-variant": "#544600",
+                        "secondary-fixed": "#ffe16d",
+                        "on-background": "#e5e2e1",
+                        "outline": "#8d90a2",
+                        "on-primary-container": "#dfe3ff",
+                        "primary-container": "#0052ff",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "surface-tint": "#b7c4ff",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "error": "#ffb4ab",
+                        "tertiary": "#c8c6c5",
+                        "tertiary-container": "#676666",
+                        "outline-variant": "#434656",
+                        "on-tertiary": "#303030",
+                        "on-tertiary-fixed": "#1b1b1c",
+                        "on-surface": "#e5e2e1",
+                        "primary": "#b7c4ff",
+                        "surface-dim": "#131313",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-bright": "#393939",
+                        "secondary": "#fff9ef",
+                        "surface-variant": "#353534",
+                        "on-secondary-container": "#725f00",
+                        "on-secondary": "#3a3000",
+                        "inverse-on-surface": "#313030",
+                        "background": "#131313",
+                        "on-error": "#690005",
+                        "on-primary": "#002682",
+                        "secondary-fixed-dim": "#e9c400"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "unit": "4px",
+                        "margin-desktop": "60px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Bebas Neue"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "display-lg": ["Bebas Neue"],
+                        "headline-lg": ["Bebas Neue"],
+                        "headline-md": ["Bebas Neue"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "32px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["72px", { "lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "32px", "letterSpacing": "0.03em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col antialiased">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-gradient-to-b from-black/80 to-transparent">
+<div class="flex items-center gap-gutter">
+<a class="font-headline-md text-headline-md text-primary tracking-wider flex items-center" href="#">
+<img alt="DALYFLIX Logo" class="h-8 w-8 mr-2 object-contain rounded-DEFAULT" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWu_nfKOU6gzrIpWEos0j2ak38wZBzIqUCdbtK8BT8ExQ-YZ-euGzY9Oa_pSwFdAj9hwKhPSPpeNUPYy5N243VaxmGB_YvccFYg3c7BSjnQjrD5ZHd4YzR8iq4vnKHyAS6lCV8HIaX1-EXNR27Eb-uh-4CICtTFehfvsts3r9EUMDLB1ah1ahCaKx7CkVI1fN3D9EjwcQ9h557LCu4hA_55ohq37Rz-c2cCs-nlNq_b6nylF22IuQCz-bF7ch6UBeI2yR5JA91FxAe"/>
+                DALYFLIX
+            </a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg" href="#">Browse</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg" href="#">My List</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="#">Courses</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline">
+<img class="w-full h-full object-cover" data-alt="A cinematic headshot of a user profile avatar. The person is looking slightly off-camera with a confident expression. Cinematic lighting emphasizes their features, with a cool blue rim light and a warm key light. The background is completely dark, ensuring the focus remains on the face. Shot in high resolution, reminiscent of a streaming platform's polished user icons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNYjIgYY57nODbwmTsTW5IjlSVzqKogxH656XEexYDqdAavI1bvc2L8V0oZzqcQy5rFq7nPZQw_OiFl8gmgDGPQluIxq5tQV6g1qsV1qZLTN-nbSSj0qJAMdfryYnPP0YtR61NtJEsXRQ_yHk9yI2tlu8w16XzHOd8xfnYbY_uBzpuJjB8CkSa21XCvd2dlrGVFk2S50ym74U9fFOcLy75HLJG_hFJTmrNURMdBEFKkmg_TFqCx7pQ7Qi2R2y1xyUEfhuPd6VgymyQ"/>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Banner -->
+<section class="relative w-full h-[60vh] min-h-[400px] flex items-end">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A wide cinematic shot of a professional film set in action. A heavy-duty Arri Alexa camera sits on a dolly, framed against a moody, fog-filled studio background. Key lights cast dramatic blue and yellow cinematic tones across the scene, creating high contrast. Crew members are visible in silhouette. The image is highly detailed, emphasizing the premium, binge-worthy production quality of the course." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADQHARqlRxLmgQSUyQjVmNdjK7F_NEUF4aZXH1pb64KcUlABG2PjB0l6A3TIVIaw15E4DM5cCxVSLCewsbW59jcebRAmPIsHWvn_Sp7VCpaxATaViAad3Ug8VwSNsbFqg9v7WUEdgeZaEw3M9F6UY1lRkcJfzYKEdanAYIQWfm9KNphC_Id8_nGXOhJ8kjHHqQhqTdF2L2HwZwlPIaNJv_lVsCra7GXifk5ZVE_T7JmAfE2gU-BMqAWfS7j2lUq3MJv70-6zaVsAfd"/>
+<!-- Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-surface-container/40 to-transparent"></div>
+</div>
+<!-- Hero Content -->
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-12 flex flex-col gap-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-secondary-container text-black font-headline-md text-[16px] leading-tight px-2 py-1 rounded-sm uppercase">Top Choice</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-3xl leading-tight">Mastering Cinematic Lighting</h1>
+<div class="flex items-center gap-4 text-secondary-container font-label-lg text-label-lg mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>4h 30m</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bar_chart</span>
+<span>Intermediate</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary-container text-white font-label-lg text-label-lg px-8 py-3 rounded-DEFAULT hover:scale-105 transition-transform duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                        Reproducir
+                    </button>
+<button class="border border-white text-white font-label-lg text-label-lg px-6 py-3 rounded-DEFAULT hover:bg-white/10 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">add</span>
+                        My List
+                    </button>
+</div>
+</div>
+</section>
+<!-- Module List -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-8">Course Modules</h2>
+<div class="flex flex-col gap-unit">
+<!-- Module 1 (Active/In Progress) -->
+<div class="group flex items-center gap-6 p-4 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer relative overflow-hidden">
+<div class="relative w-48 h-28 flex-shrink-0 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a professional lighting grip adjusting a massive cinematic softbox on a dark studio set. The softbox emits a bright, pristine white light that contrasts sharply against the deep black background. Small details like the grip's gloved hands and the metallic texture of the light stand are highly visible. The image conveys practical, hands-on learning in a high-end production environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_xfG7nQorpQsR6EHEsDPO9uoGJr2Jyitt99JRKL-tScUW4bZ9hfIlkBoqCepPG13nME2nI1dPTJHIXjQcedpQ21dH9-8BxisyYuA5WAFINj_BTtArcLT8HkTXtxrRDEVCMtYVg7EjOJhr_g5n1NXkY20semE_1dq3sa-CoMBg0p_AB64XzmPT-KV0BiHy6V9wHdNOFJ2FhxIscwGZ6_2A_cBj7QOeXdmsZzP-0E6ggtGl2fyyop1qCVSs5XBLtjPhGmu-j4Ih1xyo"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<!-- Progress Bar -->
+<div class="absolute bottom-0 left-0 w-full h-1 bg-white/20">
+<div class="h-full bg-primary-container w-[65%]"></div>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h3 class="font-body-lg text-body-lg font-bold text-on-surface mb-1">1. Introduction to Three-Point Lighting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl line-clamp-2">Learn the fundamental setup used in nearly every cinematic production to separate subjects from the background.</p>
+</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap px-4">
+                        15m
+                    </div>
+</div>
+<!-- Module 2 (Locked) -->
+<div class="group flex items-center gap-6 p-4 rounded-lg bg-surface-container-low/50 relative overflow-hidden opacity-75">
+<div class="relative w-48 h-28 flex-shrink-0 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A moody, atmospheric shot of a film set illuminated only by a single, dramatic red practical light source in the background. The foreground features a silhouetted camera setup. The darkness is intentional, emphasizing the concept of painting with shadow. The image feels tense, cinematic, and professional, perfectly suited for an advanced lighting tutorial thumbnail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMmDkoYprpm7-sk74WaLS6z-aBA04sfHkkKq5rkylwagqdSWYBneBx58_HqaKJGjrlwOicm1IwX4iangLmUFwVEL6o1FWIg_Q5tCtidVbZRnX6QZMgkfuisbWxbXkpzKkXlxOuk8AAMOcpJaBpfIb8kaz44BmbDFIBuynP26saifhzd51dmMrAIU7zA0GDbCYoEi7cJsOMfYUCT3c5FZwlk91T7aFwVl_x6hkQKzSyIv-rfvezgff5ovUk3vrCgl454qdJEJjRgFmw"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline text-3xl">lock</span>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h3 class="font-body-lg text-body-lg font-bold text-outline mb-1">2. Painting with Shadow</h3>
+<p class="font-body-md text-body-md text-outline max-w-2xl line-clamp-2">Understanding negative fill and how to create dramatic, moody scenes by taking light away.</p>
+</div>
+<div class="text-outline font-label-sm text-label-sm whitespace-nowrap px-4">
+                        22m
+                    </div>
+</div>
+<!-- Module 3 (Locked) -->
+<div class="group flex items-center gap-6 p-4 rounded-lg bg-surface-container-low/50 relative overflow-hidden opacity-75">
+<div class="relative w-48 h-28 flex-shrink-0 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A vibrant, neon-drenched scene showcasing cinematic color theory. A subject is lit with contrasting teal and orange light, creating an intense, stylized visual aesthetic typical of modern sci-fi or thriller films. The background is a deep, immersive black, making the colored lighting pop. The overall mood is high-energy, modern, and visually striking." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY-xaq1kpBAVJEYrqV-BWGLU9IzBYR9sy8akILJFxg9GcFTK2x4jcU2oTbol4xpsteDUYRPf6g-uVVJaHho6z3SPS9hTf_B-9B_bzv65c7Jvx2lT-oyoiKmLQTa05m0fFhOTwj2VHQ-dCwIUTVamro54XJFW6Onpx2kJBnb9Sl4DiJIxWA2c_nn0TQkebqBt1z_B2anVicIpQ2JXkzvMoB1px0GrdBRbv4FKFmBk-pVe9nt7dnWr2mbYESvZgQPnKQakRov2Lh4IOU"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline text-3xl">lock</span>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h3 class="font-body-lg text-body-lg font-bold text-outline mb-1">3. Color Theory &amp; Gels</h3>
+<p class="font-body-md text-body-md text-outline max-w-2xl line-clamp-2">Using colored light to convey emotion and build a specific aesthetic palette for your project.</p>
+</div>
+<div class="text-outline font-label-sm text-label-sm whitespace-nowrap px-4">
+                        18m
+                    </div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-lowest mt-auto border-t border-surface-container">
+<div class="font-headline-md text-headline-md text-primary">
+            DALYFLIX
+        </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-tertiary-fixed-variant hover:text-secondary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary font-label-lg text-label-lg" href="#">Help Center</a>
+<a class="text-on-tertiary-fixed-variant hover:text-secondary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary font-label-lg text-label-lg" href="#">Terms of Service</a>
+<a class="text-on-tertiary-fixed-variant hover:text-secondary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary font-label-lg text-label-lg" href="#">Privacy Policy</a>
+<a class="text-on-tertiary-fixed-variant hover:text-secondary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary font-label-lg text-label-lg" href="#">Contact Us</a>
+<a class="text-on-tertiary-fixed-variant hover:text-secondary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary font-label-lg text-label-lg" href="#">About DALYFLIX</a>
+</div>
+<div class="text-secondary font-label-sm text-label-sm mt-4 md:mt-0 text-center md:text-left">
+            © 2024 DALYFLIX Institutional. All rights reserved.
+        </div>
+</footer>
+</body></html>
