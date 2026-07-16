@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DALYFLIX — Aula Virtual Premium con experiencia tipo Netflix. Plataforma educativa para la maestría en IA para la Educación." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="author" content="DALYFLIX" />
+  
+  <title>DALYFLIX — Aula Virtual Premium</title>
+
+  <!-- Favicon (inline SVG as data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e50914'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='18' font-weight='900' fill='white' text-anchor='middle' dominant-baseline='middle'%3ED%3C/text%3E%3C/svg%3E" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layouts.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Intro Animation Overlay -->
+  <div id="intro-overlay">
+    <div id="start-screen" style="display:flex; flex-direction:column; align-items:center; gap: 24px; z-index: 2;">
+      <div style="font-family: var(--font-display); font-size: 3rem; font-weight: 900; color: var(--accent-red); letter-spacing: 2px;">DALYFLIX</div>
+      <button id="start-btn" style="padding: 12px 32px; font-size: 1.1rem; font-weight: bold; background: #e50914; color: white; border: none; border-radius: 4px; cursor: pointer; transition: 0.3s; box-shadow: 0 0 15px rgba(229,9,20,0.5);">Entrar al Aula</button>
+    </div>
+    <div class="intro-logo" id="intro-logo-anim" style="display: none;">DALYFLIX</div>
+  </div>
+
+  <!-- App Container -->
+  <div id="app"></div>
+
+  <!-- Google APIs -->
+  <script src="https://apis.google.com/js/api.js"></script>
+  <script src="https://accounts.google.com/gsi/client"></script>
+
+  <!-- Supabase JS Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Feature Scripts -->
+  <script type="module" src="js/accessibility.js"></script>
+  <script type="module" src="js/neuro-features.js"></script>
+
+  <!-- App Script (ES Module) -->
+  <script type="module" src="js/app.js?v=2"></script>
+</body>
+</html>
